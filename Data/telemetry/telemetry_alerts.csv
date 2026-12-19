@@ -1,0 +1,9 @@
+frame_id,timestamp_seconds,alert_type,severity,battery_percent,altitude_m,speed_mps,message
+0,0.0,NORMAL_FLIGHT,LOW,100,33.83,2.27,Drone telemetry is within normal limits.
+1,1.97,NORMAL_FLIGHT,LOW,95,21.46,4.91,Drone telemetry is within normal limits.
+2,3.94,NORMAL_FLIGHT,LOW,90,35.77,2.09,Drone telemetry is within normal limits.
+3,5.91,NORMAL_FLIGHT,LOW,85,43.31,5.95,Drone telemetry is within normal limits.
+4,7.88,NORMAL_FLIGHT,LOW,80,33.78,3.93,Drone telemetry is within normal limits.
+5,9.85,NORMAL_FLIGHT,LOW,75,20.68,7.34,Drone telemetry is within normal limits.
+6,11.82,LOW_BATTERY,HIGH,15,20.86,5.1,Drone battery is critically low.
+7,13.79,NORMAL_FLIGHT,LOW,65,33.43,5.82,Drone telemetry is within normal limits.
